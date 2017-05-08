@@ -1,5 +1,9 @@
 # GitHub **(測試練習用，資料來源維基百科)**
 ![](https://www.revive-adserver.com/media/GitHub.jpg)
+###### get img from others
+
+![](https://github.com/StevenHung/HW_20170503/blob/master/GitHub.jpg)
+###### get img from github
 
 GitHub是一個透過Git進行版本控制的軟體原始碼代管服務，由GitHub公司（曾稱Logical Awesome）的開發者Chris Wanstrath、PJ Hyett和Tom Preston-Werner使用Ruby on Rails編寫而成。
 GitHub同時提供付費帳戶和免費帳戶。這兩種帳戶都可以建立公開的代碼倉庫，但是付費帳戶還可以建立私有的代碼倉庫。根據在2009年的Git用戶調查，GitHub是最流行的Git存取站點。除了允許個人和組織建立和存取保管中的代碼以外，它也提供了一些方便社會化共同軟體開發的功能，即一般人口中的社群功能，包括允許用戶追蹤其他用戶、組織、軟體庫的動態，對軟體代碼的改動和bug提出評論等。GitHub也提供了圖表功能，用於概觀顯示開發者們怎樣在代碼庫上工作以及軟體的開發活躍程度。
